@@ -1,0 +1,18 @@
+<svg width="132" height="132" viewBox="0 0 132 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="6" width="120" height="120" rx="32" fill="url(#paint0_radial)" stroke="url(#paint1_linear)" stroke-width="12" />
+  <path d="M46 44C46 36.268 52.268 30 60 30H72C79.732 30 86 36.268 86 44V86C86 93.732 79.732 100 72 100H60C52.268 100 46 93.732 46 86V44Z" fill="white" fill-opacity="0.08" />
+  <path d="M54 48C54 42.4771 58.4772 38 64 38H68C73.5229 38 78 42.4771 78 48V82C78 87.5229 73.5229 92 68 92H64C58.4772 92 54 87.5229 54 82V48Z" fill="#6C5CE7" />
+  <path d="M38 58C38 51.3726 43.3726 46 50 46C56.6274 46 62 51.3726 62 58V88H50C43.3726 88 38 82.6274 38 76V58Z" fill="#00C2A8" fill-opacity="0.75" />
+  <path d="M70 64C70 58.4771 74.4772 54 80 54C85.5228 54 90 58.4771 90 64V80C90 85.5228 85.5228 90 80 90H70V64Z" fill="#FFB86B" fill-opacity="0.75" />
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(32 32) rotate(45) scale(144)">
+      <stop stop-color="#6C5CE7" />
+      <stop offset="0.45" stop-color="#00C2A8" />
+      <stop offset="1" stop-color="#0B1320" />
+    </radialGradient>
+    <linearGradient id="paint1_linear" x1="12" y1="12" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6C5CE7" stop-opacity="0.8" />
+      <stop offset="1" stop-color="#00C2A8" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+</svg>
