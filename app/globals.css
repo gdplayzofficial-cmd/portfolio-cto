@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 216 71% 98%;
+  --foreground: 225 35% 14%;
+  --card: 216 71% 99%;
+  --card-foreground: 225 35% 14%;
+  --muted: 216 45% 94%;
+  --muted-foreground: 225 15% 38%;
+  --popover: 216 71% 98%;
+  --popover-foreground: 225 35% 14%;
+  --border: 216 35% 86%;
+  --input: 216 35% 86%;
+  --ring: 255 84% 68%;
+  --radius: 18px;
+  --glass: 216 55% 96% / 0.72;
+  --accent: 253 79% 63%;
+  --accent-foreground: 216 71% 98%;
+  --accent-soft: 253 79% 63% / 0.16;
+  --secondary: 172 82% 45%;
+  --secondary-foreground: 210 40% 98%;
+  --destructive: 2 85% 58%;
+  --destructive-foreground: 220 40% 98%;
+  --brand-violeta: 253 79% 63%;
+  --brand-teal: 172 82% 45%;
+  --brand-amber: 34 100% 69%;
+  color-scheme: light;
+}
+
+.dark {
+  --background: 240 40% 9%;
+  --foreground: 210 40% 96%;
+  --card: 240 40% 12%;
+  --card-foreground: 210 40% 96%;
+  --muted: 240 34% 16%;
+  --muted-foreground: 211 20% 72%;
+  --popover: 240 39% 14%;
+  --popover-foreground: 210 40% 96%;
+  --border: 240 28% 22%;
+  --input: 240 28% 22%;
+  --ring: 253 90% 70%;
+  --glass: 240 34% 16% / 0.52;
+  --accent: 253 90% 70%;
+  --accent-foreground: 240 40% 14%;
+  --accent-soft: 253 90% 70% / 0.18;
+  --secondary: 166 85% 46%;
+  --secondary-foreground: 215 38% 12%;
+  --destructive: 355 70% 50%;
+  --destructive-foreground: 210 40% 96%;
+  color-scheme: dark;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    background-image: radial-gradient(circle at 20% 20%, rgba(108, 92, 231, 0.2), transparent 55%),
+      radial-gradient(circle at 80% 0%, rgba(0, 194, 168, 0.18), transparent 45%),
+      radial-gradient(circle at 50% 100%, rgba(255, 184, 107, 0.18), transparent 55%);
+    min-height: 100vh;
+    position: relative;
+  }
+}
+
+::selection {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-glass/80 backdrop-blur-md border border-white/10 shadow-soft;
+  }
+
+  .quick-link-card {
+    @apply rounded-3xl glass-panel transition-transform duration-300 ease-out hover:-translate-y-1 hover:shadow-glow;
+  }
+
+  .tilt-hover {
+    transform-style: preserve-3d;
+    perspective: 1200px;
+  }
+
+  .tilt-hover:hover > * {
+    transform: translateZ(18px);
+  }
+
+  .stroke-gradient {
+    background: linear-gradient(90deg, rgba(108, 92, 231, 0.5), rgba(0, 194, 168, 0.5));
+    -webkit-text-stroke: 1px transparent;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
